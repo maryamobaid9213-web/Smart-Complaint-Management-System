@@ -88,6 +88,32 @@ The objective of this project is to improve transparency, accountability, and ef
 
 ---
 
+## Screenshots
+
+### 1. Landing Page
+![Landing Page](01-landing-page.png)
+
+### 2. Registration Page
+![Registration Page](02-register-page.png)
+
+### 3. Login Page
+![Login Page](03-login-page.png)
+
+### 4. Student Dashboard
+![Student Dashboard](04-student-dashboard.png)
+
+### 5. Submit Complaint
+![Submit Complaint](05-submit-complaint.png)
+
+### 6. Track Complaint
+![Track Complaint](06-track-complaint.png)
+
+### 7. Admin Dashboard
+![Admin Dashboard](07-admin-dashboard.png)
+
+### 8. Staff Dashboard
+![Staff Dashboard](08-staff-dashboard.png)
+
 ## System Roles
 
 ### Student
