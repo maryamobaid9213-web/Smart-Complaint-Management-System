@@ -1,0 +1,172 @@
+/**
+ * Complaint Hub — global design system (primary actions).
+ * Loaded after theme / shell CSS. Frontend only; uses tokens from variables.css.
+ */
+
+/* -------------------------------------------------------------------------- */
+/* Public navbar — unified SaaS-style primary links (Home, Track, Login, …) */
+/* -------------------------------------------------------------------------- */
+html.theme-light .navbar-center a,
+html.theme-light .navbar-right .btn,
+html.theme-light .navbar-right .logout-btn,
+html[data-theme="light"] .navbar-center a,
+html[data-theme="light"] .navbar-right .btn,
+html[data-theme="light"] .navbar-right .logout-btn {
+    background: var(--ds-primary, #0d47a1) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--ds-primary, #0d47a1) !important;
+    border-bottom: 1px solid var(--ds-primary, #0d47a1) !important;
+    border-radius: var(--ds-btn-radius, 10px) !important;
+    padding: var(--ds-btn-padding-y, 10px) var(--ds-btn-padding-x, 20px) !important;
+    min-width: auto !important;
+    margin: 0 8px !important;
+    font-size: var(--ds-btn-font-size, 0.9375rem) !important;
+    font-weight: var(--ds-btn-font-weight, 600) !important;
+    font-family: var(--heading-font, 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif) !important;
+    letter-spacing: 0.02em !important;
+    text-shadow: none !important;
+    box-shadow: 0 1px 3px rgba(13, 71, 161, 0.2) !important;
+    top: 0 !important;
+    transition: var(--ds-btn-transition, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease) !important;
+}
+
+html.theme-light .navbar-center a:hover,
+html.theme-light .navbar-center a:focus,
+html.theme-light .navbar-center a.active,
+html.theme-light .navbar-right .btn:hover,
+html.theme-light .navbar-right .btn:focus,
+html.theme-light .navbar-right .logout-btn:hover,
+html.theme-light .navbar-right .logout-btn:focus,
+html[data-theme="light"] .navbar-center a:hover,
+html[data-theme="light"] .navbar-center a:focus,
+html[data-theme="light"] .navbar-center a.active,
+html[data-theme="light"] .navbar-right .btn:hover,
+html[data-theme="light"] .navbar-right .btn:focus,
+html[data-theme="light"] .navbar-right .logout-btn:hover,
+html[data-theme="light"] .navbar-right .logout-btn:focus {
+    background: var(--ds-primary-hover, #0a3d86) !important;
+    color: #ffffff !important;
+    border-color: var(--ds-primary-hover, #0a3d86) !important;
+    border-bottom-color: var(--ds-primary-hover, #0a3d86) !important;
+    box-shadow: 0 4px 14px rgba(13, 71, 161, 0.28) !important;
+    transform: translateY(-1px);
+    top: 0 !important;
+}
+
+html.theme-light .navbar-center a:active,
+html.theme-light .navbar-right .btn:active,
+html.theme-light .navbar-right .logout-btn:active,
+html[data-theme="light"] .navbar-center a:active,
+html[data-theme="light"] .navbar-right .btn:active,
+html[data-theme="light"] .navbar-right .logout-btn:active {
+    background: var(--ds-primary-active, #082f6f) !important;
+    border-color: var(--ds-primary-active, #082f6f) !important;
+    transform: translateY(0);
+    box-shadow: 0 1px 4px rgba(13, 71, 161, 0.25) !important;
+    top: 0 !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Primary submit / CTA (auth shell, track, generic forms — not danger/clear) */
+/* -------------------------------------------------------------------------- */
+html.theme-light body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn),
+html.theme-light body.auth-shell .submit-btn,
+html[data-theme="light"] body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn),
+html[data-theme="light"] body.auth-shell .submit-btn {
+    border-radius: var(--ds-btn-radius, 10px) !important;
+    padding: var(--ds-btn-padding-y, 10px) var(--ds-btn-padding-x, 20px) !important;
+    font-size: var(--ds-btn-font-size, 0.9375rem) !important;
+    font-weight: var(--ds-btn-font-weight, 600) !important;
+    font-family: var(--heading-font, 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif) !important;
+    border: 1px solid var(--ds-primary, #0d47a1) !important;
+    background: var(--ds-primary, #0d47a1) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 10px rgba(13, 71, 161, 0.2) !important;
+    transition: var(--ds-btn-transition, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease) !important;
+}
+
+html.theme-light body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn):hover,
+html.theme-light body.auth-shell .submit-btn:hover,
+html[data-theme="light"] body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn):hover,
+html[data-theme="light"] body.auth-shell .submit-btn:hover {
+    background: var(--ds-primary-hover, #0a3d86) !important;
+    border-color: var(--ds-primary-hover, #0a3d86) !important;
+    box-shadow: 0 6px 18px rgba(13, 71, 161, 0.28) !important;
+    transform: translateY(-1px);
+}
+
+html.theme-light body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn):active,
+html.theme-light body.auth-shell .submit-btn:active,
+html[data-theme="light"] body.auth-shell button[type="submit"]:not(.btn-delete):not(.btn-danger):not(.btn-clear):not(.app-sidebar__logout-btn):active,
+html[data-theme="light"] body.auth-shell .submit-btn:active {
+    background: var(--ds-primary-active, #082f6f) !important;
+    border-color: var(--ds-primary-active, #082f6f) !important;
+    transform: translateY(0);
+}
+
+/* App shell: primary Bootstrap-style buttons */
+html.theme-light body.sidebar-shell .app-main .btn-primary:not(.btn-delete),
+html[data-theme="light"] body.sidebar-shell .app-main .btn-primary:not(.btn-delete) {
+    border-radius: var(--ds-btn-radius, 10px) !important;
+    padding: var(--ds-btn-padding-y, 10px) var(--ds-btn-padding-x, 20px) !important;
+    font-size: var(--ds-btn-font-size, 0.9375rem) !important;
+    font-weight: var(--ds-btn-font-weight, 600) !important;
+    transition: var(--ds-btn-transition, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease) !important;
+}
+
+/* Dashboard / admin — primary action buttons (filters, apply, etc.) */
+body.sidebar-shell .app-main .filter-btn,
+body.sidebar-shell .app-main button.btn-filter,
+body.sidebar-shell .app-main .btn-apply-filters,
+body.sidebar-shell .app-main button.btn-apply-filters {
+    border-radius: var(--ds-btn-radius, 10px) !important;
+    padding: var(--ds-btn-padding-y, 10px) var(--ds-btn-padding-x, 20px) !important;
+    font-size: var(--ds-btn-font-size, 0.9375rem) !important;
+    font-weight: var(--ds-btn-font-weight, 600) !important;
+    font-family: var(--heading-font, 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif) !important;
+    transition: var(--ds-btn-transition, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease) !important;
+}
+
+body.sidebar-shell .app-main .filter-btn:hover,
+body.sidebar-shell .app-main button.btn-filter:hover,
+body.sidebar-shell .app-main .btn-apply-filters:hover,
+body.sidebar-shell .app-main button.btn-apply-filters:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(13, 71, 161, 0.22) !important;
+}
+
+/* Global hover motion for all button-like controls */
+button,
+.btn,
+a.btn,
+.submit-btn,
+.action-btn,
+.btn-primary-custom,
+.btn-edit,
+.btn-delete,
+.filter-btn,
+.btn-filter,
+.btn-apply-filters,
+.navbar-center a,
+.navbar-right .btn,
+.navbar-right .logout-btn {
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease, filter 0.2s ease !important;
+}
+
+button:hover:not(:disabled),
+.btn:hover:not(.disabled),
+a.btn:hover,
+.submit-btn:hover,
+.action-btn:hover,
+.btn-primary-custom:hover,
+.btn-edit:hover,
+.btn-delete:hover,
+.filter-btn:hover,
+.btn-filter:hover,
+.btn-apply-filters:hover,
+.navbar-center a:hover,
+.navbar-right .btn:hover,
+.navbar-right .logout-btn:hover {
+    transform: scale(1.02);
+    filter: brightness(0.94);
+}

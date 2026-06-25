@@ -1,0 +1,252 @@
+/**
+ * Shared complaint status & priority badges.
+ * Variant rules are scoped to .status-badge / .priority-badge to avoid
+ * clashing with other UI (e.g. .priority-value.priority-low on assign screen).
+ */
+
+.status-badge,
+.priority-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+.status-badge {
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.status-badge.status-pending {
+    background: #fcd34d;
+    color: #78350f;
+    border-color: rgba(120, 53, 15, 0.42);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+}
+
+.status-badge.status-pending:hover {
+    background: #fbbf24;
+    color: #451a03;
+    border-color: rgba(69, 26, 3, 0.45);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(120, 53, 15, 0.18);
+}
+
+.status-badge.status-progress,
+.status-badge.status-in_progress {
+    background: #2563eb;
+    color: #f8fafc;
+    border-color: #1d4ed8;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset;
+}
+
+.status-badge.status-progress:hover,
+.status-badge.status-in_progress:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+    border-color: #1e40af;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(29, 78, 216, 0.28);
+}
+
+.status-badge.status-resolved {
+    background: #16a34a;
+    color: #f0fdf4;
+    border-color: #15803d;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset;
+}
+
+.status-badge.status-resolved:hover {
+    background: #15803d;
+    color: #ffffff;
+    border-color: #166534;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(22, 101, 52, 0.28);
+}
+
+.status-badge.status-closed {
+    background: #475569;
+    color: #f8fafc;
+    border-color: #334155;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+}
+
+.status-badge.status-closed:hover {
+    background: #334155;
+    color: #ffffff;
+    border-color: #1e293b;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.22);
+}
+
+.status-badge.status-default {
+    background: #e2e8f0;
+    color: #1e293b;
+    border-color: #94a3b8;
+}
+
+.status-badge.status-default:hover {
+    background: #cbd5e1;
+    color: #0f172a;
+    border-color: #64748b;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.12);
+}
+
+.priority-badge.priority-low {
+    background: #d1fae5;
+    color: #047857;
+    border-color: rgba(16, 185, 129, 0.25);
+}
+
+.priority-badge.priority-medium {
+    background: #ffedd5;
+    color: #c2410c;
+    border-color: rgba(249, 115, 22, 0.28);
+}
+
+.priority-badge.priority-high {
+    background: #fee2e2;
+    color: #b91c1c;
+    border-color: rgba(239, 68, 68, 0.28);
+}
+
+.priority-badge.priority-urgent {
+    background: #fae8ff;
+    color: #86198f;
+    border-color: rgba(134, 25, 143, 0.28);
+}
+
+.priority-badge.priority-default {
+    background: #f1f5f9;
+    color: #475569;
+    border-color: rgba(71, 85, 105, 0.15);
+}
+
+html.theme-dark .status-badge.status-pending,
+html[data-theme="dark"] .status-badge.status-pending {
+    background: #b45309;
+    color: #fffbeb;
+    border-color: rgba(120, 53, 15, 0.65);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+}
+
+html.theme-dark .status-badge.status-pending:hover,
+html[data-theme="dark"] .status-badge.status-pending:hover {
+    background: #92400e;
+    color: #fffbeb;
+    border-color: rgba(69, 26, 3, 0.55);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+html.theme-dark .status-badge.status-progress,
+html.theme-dark .status-badge.status-in_progress,
+html[data-theme="dark"] .status-badge.status-progress,
+html[data-theme="dark"] .status-badge.status-in_progress {
+    background: #1d4ed8;
+    color: #eff6ff;
+    border-color: #1e40af;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+}
+
+html.theme-dark .status-badge.status-progress:hover,
+html.theme-dark .status-badge.status-in_progress:hover,
+html[data-theme="dark"] .status-badge.status-progress:hover,
+html[data-theme="dark"] .status-badge.status-in_progress:hover {
+    background: #1e40af;
+    color: #ffffff;
+    border-color: #1e3a8a;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.28);
+}
+
+html.theme-dark .status-badge.status-resolved,
+html[data-theme="dark"] .status-badge.status-resolved {
+    background: #15803d;
+    color: #ecfdf5;
+    border-color: #166534;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1) inset;
+}
+
+html.theme-dark .status-badge.status-resolved:hover,
+html[data-theme="dark"] .status-badge.status-resolved:hover {
+    background: #166534;
+    color: #ffffff;
+    border-color: #14532d;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+html.theme-dark .status-badge.status-closed,
+html[data-theme="dark"] .status-badge.status-closed {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #1e293b;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset;
+}
+
+html.theme-dark .status-badge.status-closed:hover,
+html[data-theme="dark"] .status-badge.status-closed:hover {
+    background: #1e293b;
+    color: #ffffff;
+    border-color: #0f172a;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+html.theme-dark .status-badge.status-default,
+html[data-theme="dark"] .status-badge.status-default {
+    background: #334155;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+html.theme-dark .status-badge.status-default:hover,
+html[data-theme="dark"] .status-badge.status-default:hover {
+    background: #1e293b;
+    color: #ffffff;
+    border-color: #64748b;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.22);
+}
+
+html.theme-dark .priority-badge.priority-low,
+html[data-theme="dark"] .priority-badge.priority-low {
+    background: rgba(34, 197, 94, 0.15);
+    color: #86efac;
+}
+
+html.theme-dark .priority-badge.priority-medium,
+html[data-theme="dark"] .priority-badge.priority-medium {
+    background: rgba(245, 158, 11, 0.15);
+    color: #fcd34d;
+}
+
+html.theme-dark .priority-badge.priority-high,
+html[data-theme="dark"] .priority-badge.priority-high {
+    background: rgba(239, 68, 68, 0.18);
+    color: #fca5a5;
+}
+
+html.theme-dark .priority-badge.priority-urgent,
+html[data-theme="dark"] .priority-badge.priority-urgent {
+    background: #7f1d1d;
+    color: #fff;
+}
+
+html.theme-dark .priority-badge.priority-default,
+html[data-theme="dark"] .priority-badge.priority-default {
+    background: #1f2937;
+    color: #cbd5e1;
+}

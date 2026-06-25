@@ -1,0 +1,177 @@
+/* Minimal guest/auth pages — aligned with landing (Plus Jakarta Sans, soft gradient) */
+
+.guest-body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: #0f172a;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 45%, #f1f5f9 100%);
+    -webkit-font-smoothing: antialiased;
+}
+
+.guest-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem 2rem;
+    box-sizing: border-box;
+}
+
+.guest-brand {
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
+}
+
+.guest-brand:hover {
+    color: #2563eb;
+}
+
+.guest-main {
+    width: 100%;
+    max-width: 28rem;
+}
+
+.guest-card {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.75rem 1.5rem 1.5rem;
+    box-shadow: 0 4px 24px -4px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(15, 23, 42, 0.04);
+}
+
+.guest-card + .guest-card {
+    margin-top: 1rem;
+}
+
+.guest-card__title {
+    margin: 0 0 0.35rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #0f172a;
+}
+
+.guest-card__lead {
+    margin: 0 0 1.25rem;
+    font-size: 0.875rem;
+    color: #64748b;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.guest-form .mb-3:last-of-type {
+    margin-bottom: 0.25rem !important;
+}
+
+.guest-form label {
+    font-weight: 600;
+    font-size: 0.8125rem;
+    color: #334155;
+    margin-bottom: 0.35rem;
+}
+
+.guest-form .form-control {
+    border-radius: 0.5rem;
+    border: 1px solid #cbd5e1;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9375rem;
+}
+
+.guest-form .form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+.guest-btn-primary {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    border-radius: 0.5rem;
+    border: none;
+    background: #2563eb;
+    color: #fff;
+    transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.guest-btn-primary:hover {
+    background: #1d4ed8;
+    color: #fff;
+}
+
+.guest-btn-primary:active {
+    transform: translateY(1px);
+}
+
+.guest-links {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.guest-links a {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.guest-links a:hover {
+    text-decoration: underline;
+}
+
+.guest-links p {
+    margin: 0.35rem 0 0;
+}
+
+.guest-links p:first-child {
+    margin-top: 0;
+}
+
+.guest-footer {
+    margin: 1.75rem 0 0;
+    font-size: 0.8125rem;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.guest-links--bare {
+    border-top: none;
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.track-result__label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+    margin-bottom: 0.2rem;
+}
+
+.track-result__value {
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: #0f172a;
+}
+
+.track-ticket {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-weight: 700;
+}
+

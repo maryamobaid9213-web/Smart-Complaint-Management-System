@@ -1,0 +1,240 @@
+/**
+ * Reusable admin dashboard actions (Manage Staff, Manage Registrations)
+ * — primary = sidebar-aligned blue, edit/delete for table row actions
+ */
+
+/* Primary (Add Staff, Add registration) */
+body.sidebar-shell .app-main .btn-primary-custom,
+.btn-primary-custom {
+    background-color: #0d47a1;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    font-family: var(--heading-font, 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif);
+    border: none;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+    width: auto;
+    cursor: pointer;
+    line-height: 1.2;
+    box-shadow: 0 1px 3px rgba(13, 71, 161, 0.25);
+}
+
+body.sidebar-shell .app-main .btn-primary-custom:hover,
+.btn-primary-custom:hover {
+    background-color: #0a3d86;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(13, 71, 161, 0.28);
+    transform: translateY(-1px);
+}
+
+body.sidebar-shell .app-main .btn-primary-custom:active,
+.btn-primary-custom:active {
+    background-color: #082f6f;
+    transform: translateY(0);
+}
+
+/* Row action layout (Manage Staff, etc.) */
+body.sidebar-shell .app-main .action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: nowrap;
+    min-width: 0;
+}
+
+body.sidebar-shell .app-main .action-buttons__form {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Edit (table) */
+body.sidebar-shell .app-main a.btn-edit,
+a.btn-edit,
+body.sidebar-shell .app-main button.btn-edit {
+    background-color: #0d47a1;
+    color: #fff;
+    border-radius: 10px;
+    padding: 6px 12px;
+    min-width: 70px;
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 0.875rem;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+    line-height: 1.2;
+    box-shadow: 0 1px 3px rgba(13, 71, 161, 0.25);
+}
+
+body.sidebar-shell .app-main a.btn-edit:hover,
+a.btn-edit:hover,
+body.sidebar-shell .app-main button.btn-edit:hover {
+    background-color: #0a3d86;
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(13, 71, 161, 0.28);
+}
+
+/* Delete (table) */
+body.sidebar-shell .app-main button.btn-delete,
+button.btn-delete {
+    background-color: #dc2626;
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 12px;
+    min-width: 70px;
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 0.875rem;
+    border: none;
+    display: inline-block;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.2s ease;
+    line-height: 1.2;
+    box-shadow: 0 1px 2px rgba(220, 38, 38, 0.25);
+}
+
+body.sidebar-shell .app-main button.btn-delete:hover,
+button.btn-delete:hover {
+    background-color: #b91c1c;
+    color: #fff;
+}
+
+/* Panel tables use overflow:hidden on .form-container table; allow action cells to show fully */
+body.sidebar-shell .app-main .form-container .complaints-table-section table {
+    overflow: visible;
+}
+
+/* Actions column: room for two buttons, no clipping */
+body.sidebar-shell .app-main .complaints-table-section table th.actions-col,
+body.sidebar-shell .app-main .complaints-table-section table td.actions-col {
+    min-width: 150px;
+    width: 1%;
+    vertical-align: middle;
+    text-align: left;
+    overflow: visible;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Manage Staff (admin/manage_staff) — full width, compact table, row lines   */
+/* -------------------------------------------------------------------------- */
+body.sidebar-shell .app-main .form-container.admin-manage-staff {
+    max-width: 100%;
+    width: 100%;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .staff-form.staff-form--full {
+    width: 100%;
+    max-width: 100%;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .complaints-table-section.admin-manage-staff__table-wrap {
+    overflow-x: visible;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table col.admin-manage-staff__col-no {
+    width: 2.75rem;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table col.admin-manage-staff__col-gender {
+    width: 5.25rem;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table col.admin-manage-staff__col-actions {
+    width: 9.5rem;
+}
+
+/* Compact header/body cells (override panel-ui padding) */
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table thead th {
+    padding: 0.45rem 0.4rem !important;
+    font-size: 0.72rem !important;
+    line-height: 1.25;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody td {
+    padding: 0.45rem 0.4rem !important;
+    font-size: 0.8125rem;
+    line-height: 1.35;
+    vertical-align: middle;
+    border-bottom: 1px solid #e8ecf1 !important;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody tr:last-child td {
+    border-bottom: 1px solid #e8ecf1 !important;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table .admin-manage-staff__col-no {
+    text-align: center;
+    white-space: nowrap;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table .admin-manage-staff__col-gender {
+    text-align: center;
+    white-space: nowrap;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table th:not(.actions-col),
+body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table td:not(.actions-col) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .complaints-table-section table th.actions-col,
+body.sidebar-shell .app-main .form-container.admin-manage-staff .complaints-table-section table td.actions-col {
+    text-align: center;
+    vertical-align: middle;
+    min-width: 0;
+    width: 9.5rem;
+}
+
+body.sidebar-shell .app-main .form-container.admin-manage-staff .action-buttons {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+}
+
+html.theme-dark body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody td,
+html[data-theme="dark"] body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody td {
+    border-bottom-color: #334155 !important;
+}
+
+html.theme-dark body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody tr:hover td,
+html[data-theme="dark"] body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table tbody tr:hover td {
+    background: #1f2937;
+}
+
+@media (max-width: 992px) {
+    body.sidebar-shell .app-main .form-container.admin-manage-staff .complaints-table-section.admin-manage-staff__table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    body.sidebar-shell .app-main .form-container.admin-manage-staff .admin-manage-staff__table {
+        table-layout: auto;
+        min-width: 720px;
+    }
+}

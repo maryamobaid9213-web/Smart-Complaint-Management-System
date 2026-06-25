@@ -1,0 +1,91 @@
+/* Global responsive foundation (non-desktop-breaking) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+svg,
+video,
+canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Touch-friendly controls baseline */
+button,
+.btn,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+a.btn {
+    min-height: 44px;
+}
+
+/* Common cards/forms on auth + tracking pages */
+.auth-card,
+.form-card,
+.track-card,
+.guest-card {
+    width: min(100%, 480px);
+    max-width: 100%;
+}
+
+/* Generic overflow safety for data-heavy pages */
+.table-wrapper,
+.table-responsive,
+.table-container,
+.data-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    max-width: 100%;
+}
+
+/* Responsive shell helpers across student/staff/admin pages */
+@media (max-width: 992px) {
+    .dashboard-grid,
+    .stats-grid,
+    .cards-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .chart-container,
+    .chart-card,
+    .card,
+    .panel,
+    .stat-card {
+        max-width: 100%;
+    }
+}
+
+/* Mobile form polish */
+@media (max-width: 768px) {
+    .auth-card,
+    .form-card,
+    .track-card,
+    .guest-card {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    input,
+    select,
+    textarea,
+    button,
+    .btn {
+        max-width: 100%;
+    }
+}

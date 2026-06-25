@@ -1,0 +1,161 @@
+/* Global UI refresh: modern spacing, cards, forms, tables, responsive */
+
+:root {
+    --ui-primary: #0d47a1;
+    --ui-primary-hover: #0a3d86;
+    --ui-success: #15803d;
+    --ui-surface: #ffffff;
+    --ui-surface-alt: #f8fafc;
+    --ui-border: #dbe3ef;
+    --ui-text: #0f172a;
+    --ui-muted: #64748b;
+    --ui-radius: 12px;
+    --ui-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    --ui-transition: all 0.25s ease;
+}
+
+html.theme-dark,
+html[data-theme="dark"] {
+    --ui-primary: #0d47a1;
+    --ui-primary-hover: #1565c0;
+    --ui-success: #22c55e;
+    --ui-surface: #1e1e1e;
+    --ui-surface-alt: #111827;
+    --ui-border: #374151;
+    --ui-text: #e5e7eb;
+    --ui-muted: #94a3b8;
+    --ui-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Shared card layout */
+body .form-container,
+body.sidebar-shell .app-main .form-container,
+body.sidebar-shell .app-main .filter-section,
+body.sidebar-shell .app-main .filter-container,
+body.sidebar-shell .app-main .complaints-table-section,
+body.sidebar-shell .app-main .stat-card,
+body.sidebar-shell .app-main .dashboard-panel {
+    border-radius: var(--ui-radius) !important;
+    border: 1px solid var(--ui-border) !important;
+    background: var(--ui-surface) !important;
+    box-shadow: var(--ui-shadow);
+    transition: var(--ui-transition);
+}
+
+body.sidebar-shell .app-main .form-container:hover,
+body.sidebar-shell .app-main .filter-section:hover,
+body.sidebar-shell .app-main .filter-container:hover,
+body.sidebar-shell .app-main .complaints-table-section:hover {
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+/* Better spacing/alignment */
+body.sidebar-shell .app-main .form-container {
+    padding: 1.5rem 1.5rem 1.75rem !important;
+    margin-bottom: 1.5rem !important;
+}
+
+body.sidebar-shell .app-main .row {
+    row-gap: 0.4rem;
+}
+
+/* Inputs and controls */
+body.sidebar-shell .app-main input[type="text"],
+body.sidebar-shell .app-main input[type="email"],
+body.sidebar-shell .app-main input[type="password"],
+body.sidebar-shell .app-main input[type="date"],
+body.sidebar-shell .app-main input[type="number"],
+body.sidebar-shell .app-main textarea,
+body.sidebar-shell .app-main select {
+    border: 1px solid var(--ui-border) !important;
+    border-radius: 10px !important;
+    background: var(--ui-surface-alt) !important;
+    color: var(--ui-text) !important;
+    padding: 0.6rem 0.75rem !important;
+    font-size: 0.95rem !important;
+    transition: var(--ui-transition);
+}
+
+body.sidebar-shell .app-main input:focus,
+body.sidebar-shell .app-main textarea:focus,
+body.sidebar-shell .app-main select:focus {
+    border-color: var(--ui-primary) !important;
+    box-shadow: 0 0 0 0.2rem var(--ds-primary-focus-ring, rgba(13, 71, 161, 0.22)) !important;
+    outline: none !important;
+}
+
+/* Buttons */
+body.sidebar-shell .app-main .action-btn,
+body.sidebar-shell .app-main .btn,
+body.sidebar-shell .app-main button[type="submit"],
+body.sidebar-shell .app-main a.btn {
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: var(--ui-transition) !important;
+}
+
+body.sidebar-shell .app-main .btn-primary,
+body.sidebar-shell .app-main .btn-filter,
+body.sidebar-shell .app-main .btn-apply-filters {
+    background: var(--ui-primary) !important;
+    color: #fff !important;
+    border-color: var(--ui-primary) !important;
+}
+
+body.sidebar-shell .app-main .btn-primary:hover,
+body.sidebar-shell .app-main .btn-filter:hover,
+body.sidebar-shell .app-main .btn-apply-filters:hover {
+    background: var(--ui-primary-hover) !important;
+    border-color: var(--ui-primary-hover) !important;
+    transform: translateY(-1px);
+}
+
+body.sidebar-shell .app-main .btn-success,
+body.sidebar-shell .app-main .assign-btn {
+    background: var(--ui-success) !important;
+    border-color: var(--ui-success) !important;
+}
+
+/* Tables */
+body.sidebar-shell .app-main .form-container table,
+body.sidebar-shell .app-main .complaints-table-section table {
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+body.sidebar-shell .app-main .form-container table thead th,
+body.sidebar-shell .app-main .complaints-table-section table thead th {
+    background: var(--ui-primary) !important;
+    color: #fff !important;
+    padding: 0.8rem 0.9rem !important;
+}
+
+body.sidebar-shell .app-main .form-container table tbody td {
+    padding: 0.82rem 0.9rem !important;
+}
+
+html.theme-light body.sidebar-shell .app-main .form-container table tbody tr:nth-child(even) td,
+html[data-theme="light"] body.sidebar-shell .app-main .form-container table tbody tr:nth-child(even) td {
+    background: #fbfdff;
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+    body.sidebar-shell .app-main .form-container {
+        padding: 1rem !important;
+    }
+
+    body.sidebar-shell .app-main .complaints-table-section {
+        padding: 0.9rem !important;
+    }
+
+    body.sidebar-shell .app-main .stats-section {
+        grid-template-columns: 1fr !important;
+    }
+
+    body.sidebar-shell .app-main .action-btn,
+    body.sidebar-shell .app-main .btn {
+        width: auto;
+        min-height: 36px;
+    }
+}
